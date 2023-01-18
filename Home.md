@@ -1,1 +1,1 @@
-(https://github.com/ReqDoc/wasteETMSProject/wiki/Bussiness-Analysis-Notes)
+(https://github.com/ReqDoc/wasteETMSProject/wiki/Business-Analysis-Notes)
