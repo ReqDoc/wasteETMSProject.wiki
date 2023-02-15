@@ -39,7 +39,9 @@ Well-formed requirements should be descriptive with definitions to assist in ide
 * Rationale - The rationale provides the reason that the requirement is needed and points to any supporting analysis, trade study, modelling, simulation or other substantive objective evidence.
 * Difficulty - The assumed difficulty for each requirement should be noted (e.g., Easy/Nominal/ Difficult) to help with cost modeling and identifying affordability and breadth.
 * Type - Requirements vary in intent and in the kinds of properties they represent. Use of a type attribute aids in identifying relevant requirements and categorizing requirements into groups for analysis and allocation. 
+
 <a/>
+
 Important examples of requirement types:
 * Functional/Performance - Functional requirements describe the system or system element functions or tasks to be performed by the system.
 * Interface -  Interface requirements are the definition of how the system is required to interact with external systems (external interface), or how system elements within the system, including human elements, interact with each other (internal interface).
