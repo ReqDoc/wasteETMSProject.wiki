@@ -22,7 +22,7 @@ Requirements should state 'what' is needed, not 'how'. Vague and general terms s
 * Superlatives - 'best', 'most'
 * Subjective language - 'user friendly', 'easy to use', 'cost-effective'
 * Vague pronouns - 'it', 'this', 'that'
-* Adverbs and adjectives - 'almost always', significant, minimal
+* Adverbs and adjectives - 'almost always', 'significant', 'minimal'
 * Ambiguous logical statements - 'or', 'and/or'
 * Open-ended non-verifiable terms - 'provide support', 'but not limited to', 'as a minimum'
 * Comparative phrases - 'better than', 'higher quality'
