@@ -18,7 +18,17 @@ Each stakeholder, system, and system element will have the following characteris
 * Correct - The requirement is an accurate representation of the entity need from which it was transformed.
 * Conforming - The individual items conform to an approved standard template and style for writing requirements, when applicable.
 ## Requirements language criteria
-
+Requirements should state 'what' is needed, not 'how'. Vague and general terms shall be avoided. All assumptions made regarding a requirement shall be documented and validated in one of the requirement's attributes (e.g., rationale) associated with a requirement or in an accompanying document. Include definitions as declarative statements, not requirements. Avoid using ambiguous terms such as:
+* Superlatives (best, most)
+* Subjective language (user friendly, easy to use, cost-effective)
+* Vague pronouns (it, this, that)
+* Adverbs and adjectives (almost always, significant, minimal)
+* Ambiguous logical statements (or, and/or)
+* Open-ended non-verifiable terms (provide support, but not limited to, as a minimum)
+* Comparative phrases (better than, higher quality)
+* Loopholes (if possible, as appropriate, as applicable)
+* Terms that imply totality (all, always, never, every)
+* Incomplete references (not specifying references throughout the document with dates, version numbers, etc.)
 ## Requirements Attributes
 
 # Sample Requirement Statement
