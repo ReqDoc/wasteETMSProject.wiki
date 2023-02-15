@@ -8,15 +8,15 @@ Functional requirements define the functionality of which the software is capabl
 A well-formed specified requirement is met by a system to solve a problem, meet a stakeholder's need, or achieve a goal. It can also be measured, bounded, verified, and its performance can be defined. A requirement is a statement that expresses a need along with the constraints and conditions associated with it. Requirements have specific keywords such as "shall" that signal its presence such as using an active voice and positive statements. All terms specific to requirements engineering need to be formally defined and are in the format of [Condition] [Subject] [Action] [Object] [Constraint of Action]. Conditions are measurable qualitative or quantitative attributes for a requirement. Constraints restrict the design solution or implementation and may be specified in relation to a requirement or set of requirements or even as its own stand-alone requirement. Requirements may be ranked according to their priority, timing, or importance and in scenarios are formed from a user's perspective.
 ## Characteristics of individual requirements
 Each stakeholder, system, and system element will have the following characteristics: 
-Necessary - The requirement defines an essential capability, characteristic, constraint and/or quality factor.
-Appropriate - The specific intent and amount of detail of the requirement is appropriate to the level of the entity to which it refers. 
-Unambiguous - The requirement is stated in such a way so that it can be interpreted in only one way.
-Complete - The requirement sufficiently describes the necessary capability, characteristic, constraint or quality factor to meet the entity need without needing other information to understand the requirement.
-Singular - The requirement states a single capability, characteristic, constraint or quality factor.
-Feasible - The requirement can be realized within system constraints (e.g., cost, schedule, technical) with acceptable risk.
-Verifiable - The requirement is structured and worded such that its realization can be proven (verified) to the customer’s satisfaction at the level the requirements exists.
-Correct - The requirement is an accurate representation of the entity need from which it was transformed.
-Conforming - The individual items conform to an approved standard template and style for writing requirements, when applicable.
+* Necessary - The requirement defines an essential capability, characteristic, constraint and/or quality factor.
+* Appropriate - The specific intent and amount of detail of the requirement is appropriate to the level of the entity to which it refers. 
+* Unambiguous - The requirement is stated in such a way so that it can be interpreted in only one way.
+* Complete - The requirement sufficiently describes the necessary capability, characteristic, constraint or quality factor to meet the entity need without needing other information to understand the requirement.
+* Singular - The requirement states a single capability, characteristic, constraint or quality factor.
+* Feasible - The requirement can be realized within system constraints (e.g., cost, schedule, technical) with acceptable risk.
+* Verifiable - The requirement is structured and worded such that its realization can be proven (verified) to the customer’s satisfaction at the level the requirements exists.
+* Correct - The requirement is an accurate representation of the entity need from which it was transformed.
+* Conforming - The individual items conform to an approved standard template and style for writing requirements, when applicable.
 ## Requirements language criteria
 
 ## Requirements attributes
