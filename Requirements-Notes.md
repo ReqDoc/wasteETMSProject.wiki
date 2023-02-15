@@ -1,5 +1,5 @@
 # General Requirement Statement Notes
-
+Requirements need to be well-documented and unambiguous so they cause no confusion and are simplistic and easy to read, as well as verifiable, feasible and complete. They can be implemented on a process, product, system, function, or even as a nonfunctional requirement depending on what you need it for. This helps the development of the product so everyone is on the same page and the final product is developed to meet the user's needs and everyone is satisfied.
 ## Product and Process Requirements
 A product requirement is a requirement which defines the constraints and needs on the software that is going to be developed. A process requirement is a requirement which defines a constraint on how to develop the software.
 ## Functional and Nonfunctional Requirements
@@ -19,20 +19,35 @@ Each stakeholder, system, and system element will have the following characteris
 * Conforming - The individual items conform to an approved standard template and style for writing requirements, when applicable.
 ## Requirements language criteria
 Requirements should state 'what' is needed, not 'how'. Vague and general terms shall be avoided. All assumptions made regarding a requirement shall be documented and validated in one of the requirement's attributes (e.g., rationale) associated with a requirement or in an accompanying document. Include definitions as declarative statements, not requirements. Avoid using ambiguous terms such as:
-* Superlatives (best, most)
-* Subjective language (user friendly, easy to use, cost-effective)
-* Vague pronouns (it, this, that)
-* Adverbs and adjectives (almost always, significant, minimal)
-* Ambiguous logical statements (or, and/or)
-* Open-ended non-verifiable terms (provide support, but not limited to, as a minimum)
-* Comparative phrases (better than, higher quality)
-* Loopholes (if possible, as appropriate, as applicable)
-* Terms that imply totality (all, always, never, every)
-* Incomplete references (not specifying references throughout the document with dates, version numbers, etc.)
+* Superlatives - 'best', 'most'
+* Subjective language - 'user friendly', 'easy to use', 'cost-effective'
+* Vague pronouns - 'it', 'this', 'that'
+* Adverbs and adjectives - 'almost always', significant, minimal
+* Ambiguous logical statements - 'or', 'and/or'
+* Open-ended non-verifiable terms - 'provide support', 'but not limited to', 'as a minimum'
+* Comparative phrases - 'better than', 'higher quality'
+* Loopholes - 'if possible', 'as appropriate', 'as applicable'
+* Terms that imply totality - 'all', 'always', 'never', 'every'
+* Incomplete references - not specifying references throughout the document with dates, version numbers, etc.
 ## Requirements Attributes
-
+Well-formed requirements should be descriptive with definitions to assist in identifying requirements that are relevant and to help understand and maange them. Important examples of requirements attributes:
+* Identification - Each requirement should be uniquely identified (i.e., number, name tag, mnemonic). Identification can reflect linkages and relationships, if needed, or they can be separate from identification. 
+* Version Number - This is to make sure that the correct version of the requirement is being implemented as well as to provide an indication of the volatility of the requirement.
+* Owner - The person or element of the organization that maintains the requirement, who has the right to say something about this requirement, approves changes to the requirement, and reports the status of the requirement.
+* Stakeholder Priority - The priority of each requirement should be identified. This may be established through a consensus process among potential stakeholders. As appropriate, a scale such as 1-5 or a simple scheme such as High, Medium or Low, could be used for identifying the priority of each requirement. 
+* Risk - A risk value assigned to each requirement based on risk factors. 
+* Rationale - The rationale provides the reason that the requirement is needed and points to any supporting analysis, trade study, modelling, simulation or other substantive objective evidence.
+* Difficulty - The assumed difficulty for each requirement should be noted (e.g., Easy/Nominal/ Difficult) to help with cost modeling and identifying affordability and breadth.
+* Type - Requirements vary in intent and in the kinds of properties they represent. Use of a type attribute aids in identifying relevant requirements and categorizing requirements into groups for analysis and allocation.
+Important examples of requirement types:
+* Functional/Performance - Functional requirements describe the system or system element functions or tasks to be performed by the system.
+* Interface -  Interface requirements are the definition of how the system is required to interact with external systems (external interface), or how system elements within the system, including human elements, interact with each other (internal interface).
+* Process - stakeholder, usually acquirer or user, requirements imposed through the contract or statement of work. Process requirements include: compliance with national, state or local laws, including environmental laws, administrative requirements, acquirer/supplier relationship requirements and specific work directives.
+* Quality - Include a number of the 'ilities' in requirements to include, for example, transportability, survivability, flexibility, portability, reusability, reliability, maintainability and security. 
+* Usability/Quality-in-Use - Provide the basis for the design and evaluation of systems to meet the user needs.
+* Human Factors -  State required characteristics for the outcomes of interaction with human users (and other stakeholders affected by use) in terms of safety, performance, effectiveness, efficiency, reliability, maintainability, health, well-being and satisfaction.
 # Sample Requirement Statement
-
+No code shall be pushed to deployment unless it passes all testing.
 ## Characteristics of this Individual Requirement
 
 ## Requirements Language Criteria
