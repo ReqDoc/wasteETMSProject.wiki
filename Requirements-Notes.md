@@ -30,7 +30,7 @@ Requirements should state 'what' is needed, not 'how'. Vague and general terms s
 * Terms that imply totality - 'all', 'always', 'never', 'every'
 * Incomplete references - not specifying references throughout the document with dates, version numbers, etc.
 ## Requirements Attributes
-Well-formed requirements should be descriptive with definitions to assist in identifying requirements that are relevant and to help understand and maange them. Important examples of requirements attributes:
+Well-formed requirements should be descriptive with definitions to assist in identifying requirements that are relevant and to help understand and manage them. Important examples of requirements attributes:
 * Identification - Each requirement should be uniquely identified (i.e., number, name tag, mnemonic). Identification can reflect linkages and relationships, if needed, or they can be separate from identification. 
 * Version Number - This is to make sure that the correct version of the requirement is being implemented as well as to provide an indication of the volatility of the requirement.
 * Owner - The person or element of the organization that maintains the requirement, who has the right to say something about this requirement, approves changes to the requirement, and reports the status of the requirement.
