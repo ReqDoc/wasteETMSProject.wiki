@@ -40,12 +40,12 @@ Well-formed requirements should be descriptive with definitions to assist in ide
 * Difficulty - The assumed difficulty for each requirement should be noted (e.g., Easy/Nominal/ Difficult) to help with cost modeling and identifying affordability and breadth.
 * Type - Requirements vary in intent and in the kinds of properties they represent. Use of a type attribute aids in identifying relevant requirements and categorizing requirements into groups for analysis and allocation. 
 Important examples of requirement types:
-** Functional/Performance - Functional requirements describe the system or system element functions or tasks to be performed by the system.
-** Interface -  Interface requirements are the definition of how the system is required to interact with external systems (external interface), or how system elements within the system, including human elements, interact with each other (internal interface).
-** Process - stakeholder, usually acquirer or user, requirements imposed through the contract or statement of work. Process requirements include: compliance with national, state or local laws, including environmental laws, administrative requirements, acquirer/supplier relationship requirements and specific work directives.
-** Quality - Include a number of the 'ilities' in requirements to include, for example, transportability, survivability, flexibility, portability, reusability, reliability, maintainability and security. 
-** Usability/Quality-in-Use - Provide the basis for the design and evaluation of systems to meet the user needs.
-** Human Factors -  State required characteristics for the outcomes of interaction with human users (and other stakeholders affected by use) in terms of safety, performance, effectiveness, efficiency, reliability, maintainability, health, well-being and satisfaction.
+* * Functional/Performance - Functional requirements describe the system or system element functions or tasks to be performed by the system.
+* * Interface -  Interface requirements are the definition of how the system is required to interact with external systems (external interface), or how system elements within the system, including human elements, interact with each other (internal interface).
+* * Process - stakeholder, usually acquirer or user, requirements imposed through the contract or statement of work. Process requirements include: compliance with national, state or local laws, including environmental laws, administrative requirements, acquirer/supplier relationship requirements and specific work directives.
+* * Quality - Include a number of the 'ilities' in requirements to include, for example, transportability, survivability, flexibility, portability, reusability, reliability, maintainability and security. 
+* * Usability/Quality-in-Use - Provide the basis for the design and evaluation of systems to meet the user needs.
+* * Human Factors -  State required characteristics for the outcomes of interaction with human users (and other stakeholders affected by use) in terms of safety, performance, effectiveness, efficiency, reliability, maintainability, health, well-being and satisfaction.
 # Sample Requirement Statement
 No code shall be pushed to deployment unless it passes all testing.
 ## Characteristics of this Individual Requirement
