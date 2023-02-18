@@ -60,7 +60,7 @@ No code shall be pushed to deployment unless it passes all testing.
 * Feasible - The requirement can be realized within system constraints (e.g., cost, schedule, technical) with acceptable risk.
 * Verifiable - The requirement is structured and worded such that its realization can be proven (verified) to the customer’s satisfaction at the level the requirements exists.
 * Correct - The requirement is an accurate representation of the entity need from which it was transformed.
-* Conforming - The individual items conform to an approved standard template and style for writing requirements, when applicable.
+* Conforming - This requirement uses a syntax templates from 29148-2018 5.2.4 Figure 1 — Examples of functional requirements syntax.  
 ## Requirements Language Criteria
 
 ## Requirements Attributes
