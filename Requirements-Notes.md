@@ -50,7 +50,8 @@ Important examples of requirement types:
 * Usability/Quality-in-Use - Provide the basis for the design and evaluation of systems to meet the user needs.
 * Human Factors -  State required characteristics for the outcomes of interaction with human users (and other stakeholders affected by use) in terms of safety, performance, effectiveness, efficiency, reliability, maintainability, health, well-being and satisfaction.
 # Sample Requirement Statement
-The Employee Time Management System (ETMS)[Subject], shall display an employee's time punches [Action] in ascending order [Value] from which they first punched in to their final punch out of the day with lunch breaks included in between. ## Characteristics of this Individual Requirement
+The Employee Time Management System (ETMS)[Subject], shall display an employee's time punches [Action] in ascending order [Value] from which they first punched in to their final punch out of the day with lunch breaks included in between. 
+## Characteristics of this Individual Requirement
 * Necessary - The requirement defines the essential capability of the system which is to display the employees punches in order of which they punched in and punched out. It clearly states in what order if should be displayed and what the employee should be seeing from the system. This requirement clearly states the essential capabilities of what is needed from the project/system.
 * Appropriate - The specific intent and amount of detail of the requirement is appropriate to the level of the entity to which it refers. 
 * Unambiguous - The requirement is stated as it reads, one of the capabilities of the system is it shall display when an employee first punches in and it shows the punches in ascending order from the first punch in to the final punches out. Lunch breaks are included within those punches which is why it explicitly states in order from the initial punch in of the day to the final punch out of the day.
