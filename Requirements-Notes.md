@@ -52,15 +52,15 @@ Important examples of requirement types:
 # Sample Requirement Statement
 No code shall be pushed to deployment unless it passes all testing.
 ## Characteristics of this Individual Requirement
-Necessary - The requirement defines an essential capability, characteristic, constraint and/or quality factor.
-Appropriate - The specific intent and amount of detail of the requirement is appropriate to the level of the entity to which it refers.
-Unambiguous - The requirement is stated in such a way so that it can be interpreted in only one way.
-Complete - The requirement sufficiently describes the necessary capability, characteristic, constraint or quality factor to meet the entity need without needing other information to understand the requirement.
-Singular - The requirement states a single capability, characteristic, constraint or quality factor.
-Feasible - The requirement can be realized within system constraints (e.g., cost, schedule, technical) with acceptable risk.
-Verifiable - The requirement is structured and worded such that its realization can be proven (verified) to the customer’s satisfaction at the level the requirements exists.
-Correct - The requirement is an accurate representation of the entity need from which it was transformed.
-Conforming - The individual items conform to an approved standard template and style for writing requirements, when applicable.
+* Necessary - The requirement defines an essential capability, characteristic, constraint and/or quality factor.
+* Appropriate - The specific intent and amount of detail of the requirement is appropriate to the level of the entity to which it refers. 
+* Unambiguous - The requirement is stated in such a way so that it can be interpreted in only one way.
+* Complete - The requirement sufficiently describes the necessary capability, characteristic, constraint or quality factor to meet the entity need without needing other information to understand the requirement.
+* Singular - The requirement states a single capability, characteristic, constraint or quality factor.
+* Feasible - The requirement can be realized within system constraints (e.g., cost, schedule, technical) with acceptable risk.
+* Verifiable - The requirement is structured and worded such that its realization can be proven (verified) to the customer’s satisfaction at the level the requirements exists.
+* Correct - The requirement is an accurate representation of the entity need from which it was transformed.
+* Conforming - The individual items conform to an approved standard template and style for writing requirements, when applicable.
 ## Requirements Language Criteria
 
 ## Requirements Attributes
