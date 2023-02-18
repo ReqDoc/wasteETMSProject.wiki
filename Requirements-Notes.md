@@ -50,14 +50,14 @@ Important examples of requirement types:
 * Usability/Quality-in-Use - Provide the basis for the design and evaluation of systems to meet the user needs.
 * Human Factors -  State required characteristics for the outcomes of interaction with human users (and other stakeholders affected by use) in terms of safety, performance, effectiveness, efficiency, reliability, maintainability, health, well-being and satisfaction.
 # Sample Requirement Statement
-The Employee Time Management System [Subject], shall display employees times punches [Action] in ascending order [Value] in which the first punched in to their final punch out for the day. ## Characteristics of this Individual Requirement
-* Necessary - The requirement defines an essential capability, characteristic, constraint and/or quality factor.
+The Employee Time Management System (ETMS)[Subject], shall display employees times punches [Action] in ascending order [Value] in which they first punched in for the day to their final punch out for the day with lunch breaks included within the day. ## Characteristics of this Individual Requirement
+* Necessary - The requirement defines an essential capability, characteristic, constraint and/or quality factor. The requirement defines the essential 
 * Appropriate - The specific intent and amount of detail of the requirement is appropriate to the level of the entity to which it refers. 
-* Unambiguous - The requirement is stated in such a way so that it can be interpreted in only one way.
-* Complete - The requirement sufficiently describes the necessary capability, characteristic, constraint or quality factor to meet the entity need without needing other information to understand the requirement.
-* Singular - The requirement states a single capability, characteristic, constraint or quality factor.
-* Feasible - The requirement can be realized within system constraints (e.g., cost, schedule, technical) with acceptable risk.
-* Verifiable - The requirement is structured and worded such that its realization can be proven (verified) to the customer’s satisfaction at the level the requirements exists.
+* Unambiguous - The requirement is stated as it reads, one of the capabilities of the system is it shall display when an employee first punches in and it shows the punches in ascending order from the first punch in to the final punches out. Lunch breaks are included within those punches which is why it explicitly states in order from the initial punch in of the day to the final punch out of the day.
+* Complete - This requirement shows that the necessary capabilities the system shall have by stating exactly what punches should be included for the day (including breaks) and how/in what order (ascending order) the punches shall be displayed to the employee.
+* Singular - The requirement only states a single capability in which it should display the punches inputed into the system by an employee. The requirement also has one value stating it should display the punches in ascending order starting from the first punch of the day to the final punch of the day.
+* Feasible - The requirement can be realized within system constraints (e.g., cost, schedule, technical) with acceptable risk.  
+* Verifiable - The requirement is worded in a way where it can verified to meet customer's satisfaction at the level the requirement exists because the requirement can always be revisited and ensure that it meets the subject, action, and value. If it meets that criteria and it was made according to the requirement then the system shall meet the satisfaction of showing the punches in the ascending order that is stated. Therefore, the requirement can be measured as successful if it meets the criteria listed and the customer can be satisfied with what is displayed from the requirement.
 * Correct - The requirement is an accurate representation of the entity need from which it was transformed. 
 * Conforming - This requirement uses a syntax templates from 29148-2018 5.2.4 Figure 1 — Examples of functional requirements syntax.  
 ## Requirements Language Criteria
