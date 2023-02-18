@@ -50,8 +50,7 @@ Important examples of requirement types:
 * Usability/Quality-in-Use - Provide the basis for the design and evaluation of systems to meet the user needs.
 * Human Factors -  State required characteristics for the outcomes of interaction with human users (and other stakeholders affected by use) in terms of safety, performance, effectiveness, efficiency, reliability, maintainability, health, well-being and satisfaction.
 # Sample Requirement Statement
-No code shall be pushed to deployment unless it passes all testing.
-## Characteristics of this Individual Requirement
+The Employee Time Management System [Subject], shall display employees times punches [Action] in ascending order [Value] in which the first punched in to their final punch out for the day. ## Characteristics of this Individual Requirement
 * Necessary - The requirement defines an essential capability, characteristic, constraint and/or quality factor.
 * Appropriate - The specific intent and amount of detail of the requirement is appropriate to the level of the entity to which it refers. 
 * Unambiguous - The requirement is stated in such a way so that it can be interpreted in only one way.
@@ -59,7 +58,7 @@ No code shall be pushed to deployment unless it passes all testing.
 * Singular - The requirement states a single capability, characteristic, constraint or quality factor.
 * Feasible - The requirement can be realized within system constraints (e.g., cost, schedule, technical) with acceptable risk.
 * Verifiable - The requirement is structured and worded such that its realization can be proven (verified) to the customer’s satisfaction at the level the requirements exists.
-* Correct - The requirement is an accurate representation of the entity need from which it was transformed.
+* Correct - The requirement is an accurate representation of the entity need from which it was transformed. 
 * Conforming - This requirement uses a syntax templates from 29148-2018 5.2.4 Figure 1 — Examples of functional requirements syntax.  
 ## Requirements Language Criteria
 
