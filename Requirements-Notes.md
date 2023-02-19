@@ -6,6 +6,10 @@ A product requirement is a requirement which defines the constraints and needs o
 Functional requirements define the functionality of which the software is capable of executing such as formatting text, which are often known as "features" or "capabilities." Nonfunctional requirements, also known as constraints or quality requirements, are requirements that constrain the system by defining system attributes such as security, reliability, performance, maintainability, scalability, and usability. They can be further classified into other sub-classes of requirements such as performance or reliability requirements.
 ## Requirements Construct
 A well-formed specified requirement is met by a system to solve a problem, meet a stakeholder's need, or achieve a goal. It can also be measured, bounded, verified, and its performance can be defined. A requirement is a statement that expresses a need along with the constraints and conditions associated with it. Requirements have specific keywords such as "shall" that signal its presence such as using an active voice and positive statements. All terms specific to requirements engineering need to be formally defined and are in the format of [Condition] [Subject] [Action] [Object] [Constraint of Action]. Conditions are measurable qualitative or quantitative attributes for a requirement. Constraints restrict the design solution or implementation and may be specified in relation to a requirement or set of requirements or even as its own stand-alone requirement. Requirements may be ranked according to their priority, timing, or importance and in scenarios are formed from a user's perspective.
+
+<a/>
+(Summarized from 29148-2018 5.2.4)
+
 ## Characteristics of Individual Requirements
 Each stakeholder, system, and system element will have the following characteristics: 
 * Necessary - The requirement defines an essential capability, characteristic, constraint and/or quality factor.
@@ -17,6 +21,10 @@ Each stakeholder, system, and system element will have the following characteris
 * Verifiable - The requirement is structured and worded such that its realization can be proven (verified) to the customer’s satisfaction at the level the requirements exists.
 * Correct - The requirement is an accurate representation of the entity need from which it was transformed.
 * Conforming - The individual items conform to an approved standard template and style for writing requirements, when applicable.
+
+<a/>
+(Summarized from 29148-2018 5.2.5)
+
 ## Requirements language criteria
 Requirements should state 'what' is needed, not 'how'. Vague and general terms shall be avoided. All assumptions made regarding a requirement shall be documented and validated in one of the requirement's attributes (e.g., rationale) associated with a requirement or in an accompanying document. Include definitions as declarative statements, not requirements. Avoid using ambiguous terms such as:
 * Superlatives - 'best', 'most'
@@ -29,6 +37,11 @@ Requirements should state 'what' is needed, not 'how'. Vague and general terms s
 * Loopholes - 'if possible', 'as appropriate', 'as applicable'
 * Terms that imply totality - 'all', 'always', 'never', 'every'
 * Incomplete references - not specifying references throughout the document with dates, version numbers, etc.
+
+<a/>
+
+(Summarized from 29148-2018 5.2.7)
+
 ## Requirements Attributes
 Well-formed requirements should be descriptive with definitions to assist in identifying requirements that are relevant and to help understand and manage them. Important examples of requirements attributes:
 * Identification - Each requirement should be uniquely identified (i.e., number, name tag, mnemonic). Identification can reflect linkages and relationships, if needed, or they can be separate from identification. 
@@ -49,6 +62,10 @@ Important examples of requirement types:
 * Quality - Include a number of the 'ilities' in requirements to include, for example, transportability, survivability, flexibility, portability, reusability, reliability, maintainability and security. 
 * Usability/Quality-in-Use - Provide the basis for the design and evaluation of systems to meet the user needs.
 * Human Factors -  State required characteristics for the outcomes of interaction with human users (and other stakeholders affected by use) in terms of safety, performance, effectiveness, efficiency, reliability, maintainability, health, well-being and satisfaction.
+
+<a/>
+(Summarized from 29148-2018 5.2.8)
+
 # Sample Requirement Statement
 The Employee Time Management System (ETMS), shall display an employee's time punches in ascending order from which they first punched in to their final punch out of the day with lunch breaks included in between. 
 ## Characteristics of this Individual Requirement
@@ -56,7 +73,7 @@ The Employee Time Management System (ETMS), shall display an employee's time pun
 * Appropriate -  This requirement doesn't state any system constraints such as what architecture or programming language in which this should be written in. It specifies what is needed from the system without stating any specification of how the system needs to be made or what it needs to be compatible with. These type of specifications create additional constraints for the requirement/project. Not including these additional constraints help prevent overlooking or eliminating design solutions.
 * Unambiguous - The requirement is stated as it reads, one of the capabilities of the system is it shall display when an employee first punches in and it shows the punches in ascending order from the first punch in to the final punches out. Lunch breaks are included within those punches which is why it explicitly states in order from the initial punch in of the day to the final punch out of the day.
 * Complete - This requirement shows that the necessary capabilities the system shall have by stating exactly what punches should be included for the day (including breaks) and how/in what order (ascending order) the punches shall be displayed to the employee.
-* Singular - The requirement only states a single capability in which it should display the punches inputed into the system by an employee. The requirement also has one value stating it should display the punches in ascending order starting from the first punch of the day to the final punch of the day.
+* Singular - The requirement only states a single capability in which it should display the punches inputted into the system by an employee. The requirement also has one value stating it should display the punches in ascending order starting from the first punch of the day to the final punch of the day.
 * Feasible - This requirement can be determined when it can be completed or implemented within the projects schedule. It can be clearly planned out where/when it will be constructed in the schedule and how much the cost would be if there is one. This makes it feasible as the requirements can be realized within entity constraints (cost, schedule) with acceptable risk.  
 * Verifiable - The requirement is worded in a way where it can verified to meet customer's satisfaction at the level the requirement exists because the requirement can always be revisited and ensure that it meets the subject, action, and value. If it meets that criteria and it was made according to the requirement then the system shall meet the satisfaction of showing the punches in the ascending order that is stated. Therefore, the requirement can be measured as successful if it meets the criteria listed and the customer can be satisfied with what is displayed from the requirement.
 * Correct - The problem statement states that employees don't have the ability to sign into an application or website to view the times they have clocked in and clocked out, but instead they continue to use a paper system to track and show punches. This requirement accurately  describes/represents what is needed for the business to measure success of the project.
