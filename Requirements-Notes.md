@@ -66,7 +66,7 @@ The requirement doesn't contain any superlatives stating the system shall have t
 ## Requirements Attributes
 * Identification - The unique identifier so that it can be subject to software configuration management over the entire life cycle of this feature and of the software is: _**Punches-1**_
 
-* Stakeholder Priority - This requirement is a 1 - High Priority. <br> 
+* Stakeholder Priority - This requirement is a _**1 - High Priority**_. <br> 
 This is one of the most important requirements needed to be achieved for the system as the sole purpose of the ETMS project is to display punches for employees on an website or application.
 
 * Type - This requirement is a functional requirement as this requirement describes what tasks are needed to be performed by the system. The specific task the system is needed to be perform for it to qualify as a functional requirement is it must display the employees time punches in ascending order from which they first clocked in and clocked out which is clearly stated in the requirement, making this a functional requirement. 
