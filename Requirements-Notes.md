@@ -66,6 +66,7 @@ The requirement doesn't contain any superlatives stating the system shall have t
 ## Requirements Attributes
 * Identification - 
 
-* Stakeholder Priority - 
+* Stakeholder Priority - This requirement should be listed as a 1 - High Priority
+This is one of the most important requirements needed to be achieved for the system as the sole purpose of the ETMS project is to display punches for employees on an website or application.
 
 * Type - This requirement is a functional requirement as this requirement describes what tasks are needed to be performed by the system. The specific task the system is needed to be perform for it to qualify as a functional requirement is it must display the employees time punches in ascending order from which they first clocked in and clocked out which is clearly stated in the requirement, making this a functional requirement. 
