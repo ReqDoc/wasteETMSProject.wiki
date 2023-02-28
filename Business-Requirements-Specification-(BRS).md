@@ -1,9 +1,8 @@
 # 9.2.1     Identification
 ## Employee Time Management System (ETMS)
-
-| Revision History | 
+<h1 align="center">Revision History</h1>
+| Date | Version | Description | Author(s) |  
 | ------------- | ------------- | ------------- | ------------- |
-| Date | Version | Description | Author(s) | 
 | 2/28/2023  | 1.0 | Initial document write-up | Luke Hepokoski & Jose Suarez |
 
 
