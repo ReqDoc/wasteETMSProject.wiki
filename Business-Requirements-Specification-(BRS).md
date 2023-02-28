@@ -41,8 +41,10 @@
         8.1 Acronyms and abbreviations
 
 # 9.2.3 Definitions
-
-Employee is defined as a person employed for wages or salary.
+Major stakeholders are defined as client and users.
+Client is the company that is using the product. 
+Users are employees of the company.
+Employee is defined as a person employed for wages or salary for a company. 
 Information is defined as unique identification such as employee ID, name, pay rate, birth date, address, occupation, etc.
 
 # 9.2.4 References
