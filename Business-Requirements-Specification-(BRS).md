@@ -5,7 +5,7 @@
 | Date | Version | Description | Author | 
 | ------------- | ------------- | ------------- | ------------- |
 | 2/28/2023  | 1.0 | Initial document write-up | Luke Hepokoski |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+
 
 # 9.2.2 Front matter
 ## Table of Contents
