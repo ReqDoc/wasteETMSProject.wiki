@@ -54,3 +54,9 @@ Information is defined as unique identification such as employee ID, name, pay r
   Wiegers Karl Eugene and Joy Beatty. Software Requirements. Third ed. Microsoft Press 2013.
 
 # 9.2.5 Acronyms and abbreviations
+ETMS - Employee Time Management System
+ITS - Information Technology Services
+PHP - Hypertext: PreProcessor
+MySQL - an Oracle-backed open source relational database management system (RDBMS) based on Structured Query Language (SQL).
+SQL - Structured Query Language
+RDBMS - relational database management system
