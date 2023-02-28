@@ -1,12 +1,11 @@
 # 9.2.1     Identification
 ## Employee Time Management System (ETMS)
-<h1 align="center">Revision History</h1>
-| Date | Version | Description | Author(s) |  
+## Revision History
+
+| Date | Version | Description | Author | 
 | ------------- | ------------- | ------------- | ------------- |
-| 2/28/2023  | 1.0 | Initial document write-up | Luke Hepokoski & Jose Suarez |
-
-
-
+| 2/28/2023  | 1.0 | Initial document write-up | Luke Hepokoski |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
 # 9.2.2 Front matter
 ## Table of Contents
@@ -42,10 +41,8 @@
         8.1 Acronyms and abbreviations
 
 # 9.2.3 Definitions
-Major stakeholders are defined as client and users.
-Client is the company that is using the product. 
-Users are employees of the company.
-Employee is defined as a person employed for wages or salary for a company. 
+
+Employee is defined as a person employed for wages or salary.
 Information is defined as unique identification such as employee ID, name, pay rate, birth date, address, occupation, etc.
 
 # 9.2.4 References
@@ -57,9 +54,3 @@ Information is defined as unique identification such as employee ID, name, pay r
   Wiegers Karl Eugene and Joy Beatty. Software Requirements. Third ed. Microsoft Press 2013.
 
 # 9.2.5 Acronyms and abbreviations
-* ETMS - Employee Time Management System
-* ITS - Information Technology Services
-* PHP - Hypertext: PreProcessor
-* MySQL - an Oracle-backed open source relational database management system (RDBMS) based on Structured Query Language (SQL).
-* SQL - Structured Query Language
-* RDBMS - relational database management system
