@@ -2,9 +2,9 @@
 ## Employee Time Management System (ETMS)
 ## Revision History
 
-| Date | Version | Description | Author | 
+| Date | Version | Description | Author(s) | 
 | ------------- | ------------- | ------------- | ------------- |
-| 2/28/2023  | 1.0 | Initial document write-up | Luke Hepokoski |
+| 2/28/2023  | 1.0 | Initial document write-up | Luke Hepokoski & Jose Suarez |
 
 
 # 9.2.2 Front matter
