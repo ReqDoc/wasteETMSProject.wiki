@@ -1,6 +1,6 @@
 # 9.2.1     Identification
 ## Employee Time Management System (ETMS)
-## Revision History
+ Revision History
 
 | Date | Version | Description | Author | 
 | ------------- | ------------- | ------------- | ------------- |
