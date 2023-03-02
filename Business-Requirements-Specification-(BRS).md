@@ -11,6 +11,7 @@
 ## Table of Contents
     1. Introduction
         1.1 Business purpose
+The utilities company has identified the need for a more efficient and streamlined approach to managing employee schedules and work hours. The current manual process of scheduling and tracking work hours is time-consuming and prone to errors, which can lead to employee dissatisfaction and decreased productivity.
         1.2 Business scope
         1.3 Business overview
         1.4 Definitions
