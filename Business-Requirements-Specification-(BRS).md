@@ -35,9 +35,9 @@ Version 1.0
 
         1.5 Major stakeholders 
 
-    2. References 
+2. References 
 
-    3. Business management requirements 
+3. Business management requirements 
 
         3.1 Business environment 
 
@@ -47,7 +47,7 @@ Version 1.0
 
         3.4 Information environment  
 
-    4. Business operational requirements 
+4. Business operational requirements 
 
         4.1 Business processes 
 
@@ -61,13 +61,13 @@ Version 1.0
 
         4.6 Business structure 
 
-    5. Preliminary operational concept of proposed system 
+5. Preliminary operational concept of proposed system 
 
         5.1 Preliminary operational concept  
 
         5.2 Preliminary operational scenarios 
 
-    6. Other preliminary life-cycle concepts 
+6. Other preliminary life-cycle concepts 
 
         6.1 Preliminary acquisition concept 
 
@@ -77,9 +77,9 @@ Version 1.0
 
         6.4 Preliminary retirement concept 
 
-    7. Project Constraints 
+7. Project Constraints 
 
-    8. Appendix 
+8. Appendix 
 
         8.1 Acronyms and abbreviations
 
