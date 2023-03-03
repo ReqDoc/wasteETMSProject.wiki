@@ -446,22 +446,5 @@ Constraints to performing the project would involve the need of a server to host
 
  
 
-# 8. Appendix 
-
- 
-
-## 8.1 Acronyms and abbreviations 
-
-ETMS - Employee Time Management System 
-
-ITS - Information Technology Services 
-
-PHP - Hypertext: PreProcessor 
-
-MySQL - an Oracle-backed open-source relational database management system (RDBMS) based on Structured Query Language (SQL). 
-
-SQL - Structured Query Language 
-
-RDBMS - relational database management system 
 
   
