@@ -89,11 +89,11 @@ Version 1.0
         
 ##        List of Figures
 <p align="center">
-  <img width="460" height="300" src="https://i.imgur.com/pxnfDxj.png">
+  <src="https://i.imgur.com/pxnfDxj.png">
 </p>
 <h3 align="center"> Figure 1.1 </h3> 
 <p align="center">
-  <img width="460" height="300" src="https://i.imgur.com/ASv16PF.png">
+  <src="https://i.imgur.com/ASv16PF.png">
 </p>
 <h3 align="center"> Figure 1.2 </h3> 
 
