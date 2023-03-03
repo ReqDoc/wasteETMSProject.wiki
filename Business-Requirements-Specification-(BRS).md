@@ -105,9 +105,11 @@ Version 1.0
 </p>
 <h3 align="center"> Figure 1.4 </h3>
 
- 
-##        Definitions
 
+##        Definitions
+Employee is defined as a person employed for wages or salary.
+
+Information is defined as unique identification such as employee ID, name, pay rate, birth date, address, occupation, etc
 ##        References
 
 ##        Acronyms and abbreviations
@@ -445,13 +447,5 @@ MySQL - an Oracle-backed open-source relational database management system (RDBM
 SQL - Structured Query Language 
 
 RDBMS - relational database management system 
-
-# 9.2.1     Identification 
-
-# 9.2.3 Definitions 
-
-Employee is defined as a person employed for wages or salary. 
-
-Information is defined as unique identification such as employee ID, name, pay rate, birth date, address, occupation, etc. 
 
   
