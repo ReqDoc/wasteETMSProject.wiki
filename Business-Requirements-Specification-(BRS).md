@@ -81,9 +81,7 @@ Version 1.0
 7. Project Constraints 
 
 8. Appendix 
-
         8.1 Acronyms and abbreviations
-
     
     
         
@@ -190,7 +188,10 @@ The Information Technology division is responsible for managing the systems that
 
   ## 4. Definitions 
 
- 
+ Employee is defined as a person employed for wages or salary.
+
+Information is defined as unique identification such as employee ID, name, pay rate, birth date, address, occupation, etc
+
 
   ## 5. Major stakeholders 
 
@@ -446,5 +447,19 @@ Constraints to performing the project would involve the need of a server to host
 
  
 
+# 8. Appendix
+## 8.1 Acronyms and Abbreviations
+
+ETMS - Employee Time Management System
+
+ITS - Information Technology Services
+
+PHP - Hypertext: PreProcessor
+
+MySQL - an Oracle-backed open-source relational database management system (RDBMS) based on Structured Query Language (SQL).
+
+SQL - Structured Query Language
+
+RDBMS - relational database management system
 
   
