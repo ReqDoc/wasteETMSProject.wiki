@@ -12,7 +12,7 @@ Version 1.0
 ### **Revision History**  
 
 | Date | Version | Description | Author |  
-| ------------- | ------------- | ------------- | ------------- | 
+| :---: | :---: | :---: | :---: | 
 | 2/28/2023  | 1.0 | Initial document write-up | Luke Hepokoski & Jose Suarez | 
 
 
