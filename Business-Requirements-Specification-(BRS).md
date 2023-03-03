@@ -1,6 +1,9 @@
+<p align="center">
 # System Definition Document /Business Requirements Specification (BRS) 
 By Luke Hepokoski & Jose Suarez
 Version 1.0 
+
+</p>
 
 ## Employee Time Management System (ETMS) 
 
