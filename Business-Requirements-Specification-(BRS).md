@@ -23,7 +23,7 @@ Version 1.0
 -	References
 -	Acronyms and abbreviations
 
-    1. Introduction 
+1. Introduction 
 
         1.1 Business purpose 
 
@@ -77,9 +77,11 @@ Version 1.0
 
         6.4 Preliminary retirement concept 
 
-7. Project Constraints 
-8. Appendix 
- 8.1 Acronyms and abbreviations
+    7. Project Constraints 
+
+    8. Appendix 
+
+        8.1 Acronyms and abbreviations
 
     
     
