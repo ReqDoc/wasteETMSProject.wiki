@@ -37,11 +37,6 @@ Version 1.0
         1.5 Major stakeholders 
 
 2. References 
-ISO/IEC/IEEE 29148:2018(E): ISO/IEC/IEEE International Standard - Systems and Software Engineering -- Life Cycle Processes -- Requirements Engineering. IEEE, 2018. Print. 
-  
-  P. Bourque and R.E. Fairley, eds., Guide to the Software Engineering Body of Knowledge, Version 3.0, IEEE Computer Society, 2014; www.swebok.org 
-  
-  Wiegers Karl Eugene and Joy Beatty. Software Requirements. Third ed. Microsoft Press 2013. 
 
 3. Business management requirements 
 
