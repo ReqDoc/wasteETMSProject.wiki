@@ -239,7 +239,7 @@ The company should consider legal and regulatory requirements related to employe
 
  
 
-The company should consider its competitive landscape, including the strengths and weaknesses of its competitors, and how the time management system may provide a competitive advantage. Don’t know yet. 
+The company should consider its competitive landscape, including the strengths and weaknesses of its competitors, and how the time management system may provide a competitive advantage. 
 
  
 
