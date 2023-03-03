@@ -6,10 +6,8 @@
 ### **Revision History**  
 
 | Date | Version | Description | Author |  
-
 | ------------- | ------------- | ------------- | ------------- | 
-
-| 2/28/2023  | 1.0 | Initial document write-up | Luke Hepokoski | 
+| 2/28/2023  | 1.0 | Initial document write-up | Luke Hepokoski & Jose Suarez | 
 
 
 ## Table of Contents 
