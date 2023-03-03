@@ -19,8 +19,11 @@ Version 1.0
 ## Table of Contents 
 
 •	List of Figures
+'
 •	Definitions
+'
 •	References
+'
 •	Acronyms and abbreviations
 
     1. Introduction 
