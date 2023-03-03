@@ -88,7 +88,7 @@ Version 1.0
     
         
 ##        List of Figures
-![](https://imgur.com/pxnfDxj)
+![](https://i.imgur.com/pxnfDxj.png)
 <h3 align="center"> Figure 1.1 </h3> 
 
 ##        Definitions
