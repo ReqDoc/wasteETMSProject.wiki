@@ -89,15 +89,21 @@ Version 1.0
         
 ##        List of Figures
 <p align="center">
-  ![](https://i.imgur.com/pxnfDxj.png)
+  <img width="460" height="300" src="https://i.imgur.com/pxnfDxj.png">
 </p>
 <h3 align="center"> Figure 1.1 </h3> 
 <p align="center">
-  ![](https://i.imgur.com/ASv16PF.png)
+  <img width="460" height="300" src="https://i.imgur.com/ASv16PF.png">
 </p>
 <h3 align="center"> Figure 1.2 </h3> 
-
-
+<p align="center">
+  <img width="460" height="300" src="https://i.imgur.com/Vs9wBQP.png">
+</p>
+<h3 align="center"> Figure 1.3 </h3> 
+<p align="center">
+  <img width="460" height="300" src="https://i.imgur.com/VEnzfML.png">
+</p>
+<h3 align="center"> Figure 1.4 </h3> 
 ##        Definitions
 
 ##        References
