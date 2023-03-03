@@ -12,6 +12,17 @@ By Luke Hepokoski & Jose Suarez
 
 ## Table of Contents 
 
+    
+        9.2.1 Identification
+
+        9.2.2 Front Matter
+
+        9.2.3 Definitions
+
+        9.2.4 References
+
+        9.2.5 Acronyms and abbreviations
+
     1. Introduction 
 
         1.1 Business purpose 
@@ -70,7 +81,11 @@ By Luke Hepokoski & Jose Suarez
 
     8. Appendix 
 
-        8.1 Acronyms and abbreviations 
+        8.1 Acronyms and abbreviations
+
+
+    
+        
 
  
 
