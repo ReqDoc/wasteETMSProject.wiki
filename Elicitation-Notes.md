@@ -17,13 +17,13 @@
 * Regulators - Software in regulated domains must comply with the regulatory authorities in those domains
 * Software engineers - These individuals have an interest in profiting from developing the software by reusing components in or from other products
 ## Identifying Stakeholders
-* Identify the project team - project team consists of individuals working on the project including project managers, developers, testers, and others involved in the development process.
-* Identify end users - end users are those using the software after completion
-* Identify sponsors - sponsors are those who are funding the project, could be stakeholders or internal individuals
-* Identify project owners - project owners are those invested in the success of the project and may be individuals already part of the organization or external stakeholders.
-* Identify regulatory bodies - regulatory bodies may be involved in the project, especially if needing to meet business rules which comply to certain regulations
-* Identify suppliers - suppliers may be needed to procure supplies or hardware involved in the project
-* Identify competitors - competitors may be involved due to developing similar products to the project
+* The project team - project team consists of individuals working on the project including project managers, developers, testers, and others involved in the development process.
+* End users - end users are those using the software after completion
+* Sponsors - sponsors are those who are funding the project, could be stakeholders or internal individuals
+* Project owners - project owners are those invested in the success of the project and may be individuals already part of the organization or external stakeholders.
+* Regulatory bodies - regulatory bodies may be involved in the project, especially if needing to meet business rules which comply to certain regulations
+* Suppliers - suppliers may be needed to procure supplies or hardware involved in the project
+* Competitors - competitors may be involved due to developing similar products to the project
 
 ## Sources
 * Goals - sometimes called "business concern" refers to the high-level objectives of the software and provide motivation for the software
