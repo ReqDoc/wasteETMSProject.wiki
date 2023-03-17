@@ -7,7 +7,7 @@
 * Executives - 
 * Customers -
 <p align="center">
-  <img width="400" height="400" src="https://i.imgur.com/qYAHkZ4.jpg">
+  <img width="480" height="720" src="https://i.imgur.com/qYAHkZ4.jpg">
 </p>
 <h3 align="center"> Figure 1.1 </h3> 
 ## User Characteristics
