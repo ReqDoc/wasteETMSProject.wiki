@@ -15,9 +15,15 @@
 * Customers - This group comprises those who have commissioned the software or who represent the software’s target market
 * Market analysts - Marketing people are often needed to establish market needs and to act as proxy customers
 * Regulators - Software in regulated domains must comply with the regulatory authorities in those domains
-* Software engineers - These individuals have an interest in profiting from developing the software by reusing components in or from other products.
+* Software engineers - These individuals have an interest in profiting from developing the software by reusing components in or from other products
 ## Identifying Stakeholders
 
 ## Sources
+* Goals - sometimes called "business concern" refers to the high-level objectives of the software and provide motivation for the software
+* Domain knowledge - provides the background which all elicited requirements knowledge is set to understand it
+* Stakeholders - identify, represent and manage viewpoints of different stakeholders
+* Business rules - statements that define or constrain an aspect of the business or structure of the business
+* The operational environment - requirements derived from the environment which the software will be executed in
+* The organizational environment - required to support a business process which is conditioned by structure, culture, and internal politics of the organization
 
 https://github.com/ReqDoc/wasteETMSProject/wiki/User-Characteristics
