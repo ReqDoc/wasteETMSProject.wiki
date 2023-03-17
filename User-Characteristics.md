@@ -1,15 +1,15 @@
 ## Stakeholders
-* Employees - They will be the primary users of the time management system and will be directly impacted by its functionality and ease of use
-* Human Resources Department - they will be responsible for managing employee data and ensuring compliance with employment laws and regulations
+* Employees - They will be the primary users of the time management system and will be directly impacted by its functionality and ease of use.
+* Human Resources Department - they will be responsible for managing employee data and ensuring compliance with employment laws and regulations.
 * Management - They will use the data from the time management system to make decisions about scheduling, workload, and payroll.
 * Government regulatory bodies - there may be laws or regulations that dictate how employee time must be tracked and reported.
 * IT department - responsible for implementing and maintaining the system, so it needs to be compatible with existing infrastructure and secure.
-* Executives - 
-* Customers -
+* Executives - responsible for overseeing the business and ensuring that it is profitable and successful. 
+* Customers - may be indirectly affected by the time management system, can impact the quality and efficiency of the services provided by the organization.
 <p align="center">
   <img width="719" height="303" src="https://i.imgur.com/qYAHkZ4.jpg">
 </p>
-<h3 align="center"> Figure 1.1 </h3> 
+<h3 align="center"> Org Chart </h3> 
 ## User Characteristics
 
 ## Elicitation Plan
