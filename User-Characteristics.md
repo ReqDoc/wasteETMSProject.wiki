@@ -25,6 +25,7 @@
 * How do you see the project evolving over time, and what improvements or changes would you like to see?
 
 ### Prototype Idea & How to Elicit Requirements From It
+
 * Our idea is to create a mock prototype for the system using Microsoft WinForms to make an interactive GUI that will serve as a demo for the time management system, allowing access to the different screens displayed in our Wireframe model and displaying how the system will look. You can elicit requirements from the prototype by:
   * Gathering Feedback - the prototype can be used to gather stakeholder input and improve or refine it until it meets their requirements
   * Iterative Development - developing multiple prototypes throughout the development process and displaying them to the clients allow for continuous feedback and refinements towards the end project
