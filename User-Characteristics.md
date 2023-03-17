@@ -11,11 +11,11 @@
 
 ## Elicitation Plan
 ### Example Stakeholder Interview Questions
-    * Can you describe your role in the project?
-    * What are your goals for the project, and how do you see it benefiting you or your organization?
-    * What are your expectations for the project in terms of functionality, usability, and performance?
-    * What are the potential risks or challenges associated with the project, and how can they be addressed?
-    * What are the most important features or requirements that the project should include?
-    * How do you envision the project impacting your day-to-day activities, and how will you interact with the system?
-    * Are there any specific concerns or considerations that you would like to raise about the project?
-    * How do you see the project evolving over time, and what improvements or changes would you like to see?
+    Can you describe your role in the project?
+    What are your goals for the project, and how do you see it benefiting you or your organization?
+    What are your expectations for the project in terms of functionality, usability, and performance?
+    What are the potential risks or challenges associated with the project, and how can they be addressed?
+    What are the most important features or requirements that the project should include?
+    How do you envision the project impacting your day-to-day activities, and how will you interact with the system?
+    Are there any specific concerns or considerations that you would like to raise about the project?
+    How do you see the project evolving over time, and what improvements or changes would you like to see?
