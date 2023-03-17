@@ -10,6 +10,7 @@
   <img width="719" height="303" src="https://i.imgur.com/qYAHkZ4.jpg">
 </p>
 <h3 align="center"> Org Chart </h3> 
+
 ## User Characteristics
 
 ## Elicitation Plan
