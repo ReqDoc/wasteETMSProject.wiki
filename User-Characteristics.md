@@ -19,3 +19,4 @@
     How do you envision the project impacting your day-to-day activities, and how will you interact with the system?
     Are there any specific concerns or considerations that you would like to raise about the project?
     How do you see the project evolving over time, and what improvements or changes would you like to see?
+### How to Gather, Form, & Document User Stories
