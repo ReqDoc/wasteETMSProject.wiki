@@ -6,7 +6,10 @@
 * IT department - responsible for implementing and maintaining the system, so it needs to be compatible with existing infrastructure and secure.
 * Executives - 
 * Customers -
-
+<p align="center">
+  <img width="460" height="300" src="https://i.imgur.com/qYAHkZ4.jpg">
+</p>
+<h3 align="center"> Figure 1.1 </h3> 
 ## User Characteristics
 
 ## Elicitation Plan
