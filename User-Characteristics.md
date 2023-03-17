@@ -23,6 +23,17 @@
 * How do you envision the project impacting your day-to-day activities, and how will you interact with the system?
 * Are there any specific concerns or considerations that you would like to raise about the project?
 * How do you see the project evolving over time, and what improvements or changes would you like to see?
+
+### Prototype Idea & How to Elicit Requirements From It
+* Our idea is to create a mock prototype for the system using Microsoft WinForms to make an interactive GUI that will serve as a demo for the time management system, allowing access to the different screens displayed in our Wireframe model and displaying how the system will look. You can elicit requirements from the prototype by:
+  * Gathering Feedback - the prototype can be used to gather stakeholder input and improve or refine it until it meets their requirements
+  * Iterative Development - developing multiple prototypes throughout the development process and displaying them to the clients allow for continuous feedback and refinements towards the end project
+  * Visualization - the prototype allows stakeholders to have a clear visualization of the product and how it will work, allowing for identification of potential issues earlier in the development process
+  * User Testing - the prototype can be tested with end-users to gather feedback or other issues that can then be used to further refine requirements
+
+ 
+
+
 ### How to Gather, Form, & Document User Stories
 * Identify users - identify who will be using the software
 * Conduct user research - conduct user research to understand the needs, goals, and perspectives of your users
