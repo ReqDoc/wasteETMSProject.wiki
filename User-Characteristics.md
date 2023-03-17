@@ -12,6 +12,10 @@
 <h3 align="center"> Org Chart </h3> 
 
 ## User Characteristics
+* Employees - come from diverse backgrounds in terms of educational level, technical expertise, and experience. May be comfortable with technology and software while others may be not as comfortable. Some may have disabilities requiring accessibility. 
+* Managers - require a higher level of technical expertise than employees. Will need to use the system to approve time requests, monitor employee performance, and generate reports.
+* HR Professionals - will use the system to manage employee time off, track time off hours earned (if applicable), and generate reports related to employee time management. May need the ability to manage multiple locations and employee groups within the system.
+* IT Professionals - will be responsible for maintaining and troubleshooting the system, and require a high level of technical expertise. Need to ensure that the software is secure, stable, and modular and may need to integrate the software with other systems in the organization.
 
 ## Elicitation Plan
 ### Example Stakeholder Interview Questions
@@ -31,8 +35,6 @@
   * Iterative Development - developing multiple prototypes throughout the development process and displaying them to the clients allow for continuous feedback and refinements towards the end project
   * Visualization - the prototype allows stakeholders to have a clear visualization of the product and how it will work, allowing for identification of potential issues earlier in the development process
   * User Testing - the prototype can be tested with end-users to gather feedback or other issues that can then be used to further refine requirements
-
- 
 
 
 ### How to Gather, Form, & Document User Stories
